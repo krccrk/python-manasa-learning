@@ -25,6 +25,9 @@ print('last',s[-2:], lst[-2:])
 print("s[-4:-1]",s[-4:-1])   # "cal" (s[-4] is 'c' and s[-1] is 'a', so the slice is 'cal')
 print("s[-4:2]",s[-4:2])   #WRONG OUTPUT: "nc" (s[-4] is 'c' and s[2] is 'n', so the slice is empty)
 print(lst[0:3])           # ['M', 'a', 'n']
+print(s[1:5:2])           # "aca" (s[1] is 'a', s[5] is 'l', and the step is 2, so it takes every second character)
+
+##Steps\
 print("s[::-1]",s[::-1])             # "alacnaM"
 print("lst[::-1]",lst[::-1])           # ['a', 'l', 'a', 'c', 'n', 'a', 'M']
 print(lst[::2])          # ['M', 'n', 'a']
