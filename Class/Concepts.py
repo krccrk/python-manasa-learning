@@ -25,7 +25,7 @@ class Circle:
         self.__description = "A circle has radius and diameter. The area will be calculated as 3.14 * r * r"
 
 
-c =  Circle(10);
+c = Circle(10);
 print(c.radius)
 c.color ="yello";
 c.border_thickness = 20;
@@ -69,6 +69,7 @@ class Student:
 student = Student("Manasa", date(2005, 8, 15))
 # Without __slots__, a new attribute like hobbies can be added to this object.
 student.hobbies ="Games";
+print("NOWWWWWWWWWWWWWWWWWWW")
 print(student.age)  # The property calculates the current age when we read it.
 print(student.__dict__)
 #print(student.__slots__)
@@ -80,6 +81,7 @@ print(student.__dict__)
 ## Properties  RESTRICT DYNAMIC ADDING ##########
   
 from datetime import date
+
 
 # This second Student example shows the same age property with __slots__.
 # __slots__ limits which instance attributes can be stored.
@@ -152,7 +154,7 @@ class Student:
 
 s = Student("manasa");
 
-s.gender ="F";
+#s.gender ="F";
 print(s.uniform, s.__dict__);
 ####################################
 s._gender ="Test"
@@ -173,7 +175,7 @@ class Circle:
         self.radius = radius;
         # The double underscore makes Python treat this as a name-private attribute.
         self.__description = "A circle has radius and diameter. The area will be calculated as 3.14 * r * r"
-    @staticmethod
+   ## @staticmethod
 
 c =  Circle(10);
 print(c.radius)

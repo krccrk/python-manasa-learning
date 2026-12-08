@@ -12,6 +12,7 @@ class Alumni(Student):
     def __init__(self,name:str, age:int, companyName:str):
         super().__init__(name,age);
         self.companyName =companyName;
+        self.name = "Alumni Buddy";
         self._age = 50;
         self.__id ="Al"+name+str(id);
 
@@ -24,10 +25,10 @@ if __name__ == "__main__":
     s.name ="manasa rajesh kumar";
     s._age=19;
     s.setId("55");
-    print(s._Student__id,s._age, s.name);
+    #rint(s._Student__id,s._age, s.name,s.__dict__);
 
     a = Alumni("alumini name", 35,"Microsoft")
     a.__id = "A45"
-    print(a.__id,a._age, a.name,a.companyName);
+    print(a.__dict__);
 
     

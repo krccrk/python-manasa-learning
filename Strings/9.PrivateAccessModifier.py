@@ -1,10 +1,6 @@
 class Circle:
-    def __init__(self,radius: int):
-        self.radius = radius;
-        
-    ## area seems to be private variable which can be accessed only in the Circle
-    @property 
-    def area(self):
+   ## area seems to be private variable which can be accessed only in the Circle
+    def calculateArea(self):
         return 3.14 * self.radius * self.radius;
 
     @property
@@ -18,19 +14,18 @@ class Circle:
         self._radius = value
 
 if __name__ == "__main__":
-    c = Circle(2);
+    c = Circle();
     
-
-    c.radius = 10;
-    print(c.area);
-
     c.radius = -10;
-    print(c.area);
+    print(c.calculateArea());
+  
+    c.radius = 10;
+    print(c.calculateArea());
 
-    print(c.area);
+    print(c.calculateArea());
     c.area = 40;
     
-    c = Circle(-5);
-    print(c.area);
+    c = Circle();
+    print(c.calculateArea());
 
       
