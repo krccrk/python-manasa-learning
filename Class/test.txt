@@ -1,0 +1,5 @@
+• self.name (No underscore): Public. Anyone inside or outside the class can read and change it freely.
+• self._age (Single underscore): "Internal use" hint. Shared with child classes (so a child can overwrite it), and acts as the hidden storage box behind a @property.
+• self.__id (Double underscore): Class name-tagged (_ClassName__id). Keeps a parent class's variable separate so a child class never overwrites it by accident.
+• @property (Getter): Read-only window. Lets outside code read a value like s.uniform without allowing s.uniform = ... to overwrite it.
+• @name.setter (Setter): The front-door security guard. Checks rules (like "Male" / "Female") before saving the clean value into self._name.
